@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AQ-10</title>
+<style>
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #fff;
+    color: #111;
+    margin: 0;
+    padding: 24px;
+  }
+  .page {
+    max-width: 980px;
+    margin: 0 auto;
+  }
+  h1 {
+    text-align: center;
+    margin: 0 0 20px 0;
+    font-size: 28px;
+    font-weight: 700;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+  }
+  th, td {
+    border: 1px solid #333;
+    vertical-align: middle;
+    padding: 10px 8px;
+    font-size: 16px;
+    line-height: 1.25;
+  }
+  th {
+    background: #f7f7f7;
+    font-weight: 700;
+    text-align: center;
+  }
+  .nr {
+    width: 52px;
+    text-align: center;
+    font-weight: 700;
+  }
+  .statement {
+    width: auto;
+  }
+  .option {
+    width: 120px;
+    text-align: center;
+  }
+  input[type="radio"] {
+    transform: scale(1.1);
+    cursor: pointer;
+  }
+  .actions {
+    margin-top: 18px;
+  }
+  button {
+    font-size: 16px;
+    padding: 10px 18px;
+    border: 1px solid #333;
+    background: #fff;
+    cursor: pointer;
+  }
+  #message {
+    margin-top: 18px;
+    font-size: 18px;
+    font-weight: 700;
+  }
+  #error {
+    margin-top: 14px;
+    color: #b00020;
+    font-size: 15px;
+    font-weight: 700;
+  }
+  @media (max-width: 900px) {
+    body { padding: 12px; }
+    th, td { font-size: 14px; padding: 8px 6px; }
+    .option { width: 90px; }
+  }
+</style>
+</head>
+<body>
+  <div class="page">
+    <h1>AQ-10</h1>
+
+    <form id="aq10Form">
+      <table aria-label="Kwestionariusz AQ-10">
+        <thead>
+          <tr>
+            <th class="nr">Nr</th>
+            <th class="statement">Treść stwierdzenia</th>
+            <th class="option">Zdecydowanie<br>się zgadzam</th>
+            <th class="option">Raczej się<br>zgadzam</th>
+            <th class="option">Raczej się nie<br>zgadzam</th>
+            <th class="option">Zdecydowanie<br>się nie<br>zgadzam</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="nr">1</td>
+            <td class="statement">Często zauważam ciche dźwięki, których nie słyszą inni.</td>
+            <td class="option"><input type="radio" name="q1" value="za" aria-label="Pytanie 1 - zdecydowanie się zgadzam"></td>
+            <td class="option"><input type="radio" name="q1" value="ra" aria-label="Pytanie 1 - raczej się zgadzam"></td>
+            <td class="option"><input type="radio" name="q1" value="rn" aria-label="Pytanie 1 - raczej się nie zgadzam"></td>
+            <td class="option"><input type="radio" name="q1" value="zn" aria-label="Pytanie 1 - zdecydowanie się nie zgadzam"></td>
+          </tr>
+          <tr>
+            <td class="nr">2</td>
+            <td class="statement">Zwykle koncentruję się bardziej na całym obrazie niż na detalach.</td>
+            <td class="option"><input type="radio" name="q2" value="za" aria-label="Pytanie 2 - zdecydowanie się zgadzam"></td>
+            <td class="option"><input type="radio" name="q2" value="ra" aria-label="Pytanie 2 - raczej się zgadzam"></td>
+            <td class="option"><input type="radio" name="q2" value="rn" aria-label="Pytanie 2 - raczej się nie zgadzam"></td>
+            <td class="option"><input type="radio" name="q2" value="zn" aria-label="Pytanie 2 - zdecydowanie się nie zgadzam"></td>
+          </tr>
+          <tr>
+            <td class="nr">3</td>
+            <td class="statement">W sytuacjach społecznych z łatwością śledzę rozmowy różnych osób jednocześnie.</td>
+            <td class="option"><input type="radio" name="q3" value="za" aria-label="Pytanie 3 - zdecydowanie się zgadzam"></td>
+            <td class="option"><input type="radio" name="q3" value="ra" aria-label="Pytanie 3 - raczej się zgadzam"></td>
+            <td class="option"><input type="radio" name="q3" value="rn" aria-label="Pytanie 3 - raczej się nie zgadzam"></td>
+            <td class="option"><input type="radio" name="q3" value="zn" aria-label="Pytanie 3 - zdecydowanie się nie zgadzam"></td>
+          </tr>
+          <tr>
+            <td class="nr">4</td>
+            <td class="statement">Bez problemu przechodzę od jednej aktywności do drugiej.</td>
+            <td class="option"><input type="radio" name="q4" value="za" aria-label="Pytanie 4 - zdecydowanie się zgadzam"></td>
+            <td class="option"><input type="radio" name="q4" value="ra" aria-label="Pytanie 4 - raczej się zgadzam"></td>
+            <td class="option"><input type="radio" name="q4" value="rn" aria-label="Pytanie 4 - raczej się nie zgadzam"></td>
+            <td class="option"><input type="radio" name="q4" value="zn" aria-label="Pytanie 4 - zdecydowanie się nie zgadzam"></td>
+          </tr>
+          <tr>
+            <td class="nr">5</td>
+            <td class="statement">Nie potrafię podtrzymać rozmowy z rówieśnikami.</td>
+            <td class="option"><input type="radio" name="q5" value="za" aria-label="Pytanie 5 - zdecydowanie się zgadzam"></td>
+            <td class="option"><input type="radio" name="q5" value="ra" aria-label="Pytanie 5 - raczej się zgadzam"></td>
+            <td class="option"><input type="radio" name="q5" value="rn" aria-label="Pytanie 5 - raczej się nie zgadzam"></td>
+            <td class="option"><input type="radio" name="q5" value="zn" aria-label="Pytanie 5 - zdecydowanie się nie zgadzam"></td>
+          </tr>
+          <tr>
+            <td class="nr">6</td>
+            <td class="statement">Dobrze radzę sobie w sytuacjach wymagających prowadzenia „pogawędki towarzyskiej".</td>
+            <td class="option"><input type="radio" name="q6" value="za" aria-label="Pytanie 6 - zdecydowanie się zgadzam"></td>
+            <td class="option"><input type="radio" name="q6" value="ra" aria-label="Pytanie 6 - raczej się zgadzam"></td>
+            <td class="option"><input type="radio" name="q6" value="rn" aria-label="Pytanie 6 - raczej się nie zgadzam"></td>
+            <td class="option"><input type="radio" name="q6" value="zn" aria-label="Pytanie 6 - zdecydowanie się nie zgadzam"></td>
+          </tr>
+          <tr>
+            <td class="nr">7</td>
+            <td class="statement">Gdy czytam jakąś opowieść, mam trudności ze zrozumieniem zamiarów lub uczuć bohaterów.</td>
+            <td class="option"><input type="radio" name="q7" value="za" aria-label="Pytanie 7 - zdecydowanie się zgadzam"></td>
+            <td class="option"><input type="radio" name="q7" value="ra" aria-label="Pytanie 7 - raczej się zgadzam"></td>
+            <td class="option"><input type="radio" name="q7" value="rn" aria-label="Pytanie 7 - raczej się nie zgadzam"></td>
+            <td class="option"><input type="radio" name="q7" value="zn" aria-label="Pytanie 7 - zdecydowanie się nie zgadzam"></td>
+          </tr>
+          <tr>
+            <td class="nr">8</td>
+            <td class="statement">W okresie przedszkolnym lubiłem/lubiłam się bawić z rówieśnikami „w udawanie kogoś innego".</td>
+            <td class="option"><input type="radio" name="q8" value="za" aria-label="Pytanie 8 - zdecydowanie się zgadzam"></td>
+            <td class="option"><input type="radio" name="q8" value="ra" aria-label="Pytanie 8 - raczej się zgadzam"></td>
+            <td class="option"><input type="radio" name="q8" value="rn" aria-label="Pytanie 8 - raczej się nie zgadzam"></td>
+            <td class="option"><input type="radio" name="q8" value="zn" aria-label="Pytanie 8 - zdecydowanie się nie zgadzam"></td>
+          </tr>
+          <tr>
+            <td class="nr">9</td>
+            <td class="statement">Z łatwością rozpoznaję myśli i uczucia innych osób, gdy tylko spojrzę na ich twarze.</td>
+            <td class="option"><input type="radio" name="q9" value="za" aria-label="Pytanie 9 - zdecydowanie się zgadzam"></td>
+            <td class="option"><input type="radio" name="q9" value="ra" aria-label="Pytanie 9 - raczej się zgadzam"></td>
+            <td class="option"><input type="radio" name="q9" value="rn" aria-label="Pytanie 9 - raczej się nie zgadzam"></td>
+            <td class="option"><input type="radio" name="q9" value="zn" aria-label="Pytanie 9 - zdecydowanie się nie zgadzam"></td>
+          </tr>
+          <tr>
+            <td class="nr">10</td>
+            <td class="statement">Mam trudności z nawiązywaniem nowych znajomości.</td>
+            <td class="option"><input type="radio" name="q10" value="za" aria-label="Pytanie 10 - zdecydowanie się zgadzam"></td>
+            <td class="option"><input type="radio" name="q10" value="ra" aria-label="Pytanie 10 - raczej się zgadzam"></td>
+            <td class="option"><input type="radio" name="q10" value="rn" aria-label="Pytanie 10 - raczej się nie zgadzam"></td>
+            <td class="option"><input type="radio" name="q10" value="zn" aria-label="Pytanie 10 - zdecydowanie się nie zgadzam"></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="actions">
+        <button type="button" id="scoreBtn">Pokaż wynik</button>
+      </div>
+
+      <div id="error" role="alert"></div>
+      <div id="message" aria-live="polite"></div>
+    </form>
+  </div>
+
+<script>
+  const agreeScored = new Set([1, 7, 8, 10]);
+  const disagreeScored = new Set([2, 3, 4, 5, 6, 9]);
+
+  document.getElementById('scoreBtn').addEventListener('click', function () {
+    const form = document.getElementById('aq10Form');
+    const error = document.getElementById('error');
+    const message = document.getElementById('message');
+    error.textContent = '';
+    message.textContent = '';
+
+    let score = 0;
+
+    for (let i = 1; i <= 10; i++) {
+      const checked = form.querySelector(`input[name="q${i}"]:checked`);
+      if (!checked) {
+        error.textContent = 'Proszę zaznaczyć odpowiedź przy każdym stwierdzeniu.';
+        return;
+      }
+      const v = checked.value;
+
+      if (agreeScored.has(i) && (v === 'za' || v === 'ra')) {
+        score += 1;
+      }
+      if (disagreeScored.has(i) && (v === 'rn' || v === 'zn')) {
+        score += 1;
+      }
+    }
+
+    if (score >= 7) {
+      message.textContent = 'wynik równy lub wyższy niż punkt odcięcia';
+    } else {
+      message.textContent = 'wynik poniżej progu odcięcia';
+    }
+  });
+</script>
+</body>
+</html>
